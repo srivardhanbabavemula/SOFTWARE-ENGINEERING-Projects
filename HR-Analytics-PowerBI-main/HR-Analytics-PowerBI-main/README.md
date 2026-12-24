@@ -44,4 +44,14 @@ HR Data Analytics portfolio project that deals with HR KPIs like Performance tra
 
 ###### Note: The PowerBI online publishing link isn't available right now because of subscription issues. I'll add that online link soon, so anyone can open it and interact with it as the whole thing is very dynamic.
 
+## Live sample-data demo
 
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/hr-analytics-powerbi/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Requires a Power BI workspace or a sanitized sample export for browser sharing. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

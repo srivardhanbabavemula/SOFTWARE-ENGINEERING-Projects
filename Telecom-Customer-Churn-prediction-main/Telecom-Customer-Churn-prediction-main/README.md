@@ -182,5 +182,14 @@ I am an AI Enthusiast and  Data science & ML practitioner
 [![tableau](https://raw.githubusercontent.com/Pradnya1208/Telecom-Customer-Churn-prediction/e257c5d6cf02f13072429935b0828525c601414f/icons/icons8-tableau-software%20(1).svg)][3]
 [![twitter](https://raw.githubusercontent.com/Pradnya1208/Telecom-Customer-Churn-prediction/c9f9c5dc4e24eff0143b3056708d24650cbccdde/icons/iconmonstr-twitter-5.svg)][4]
 
+## Live sample-data demo
 
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/telecom-churn/)
 
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+A hosted prediction demo needs a reviewed model and approved synthetic input. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

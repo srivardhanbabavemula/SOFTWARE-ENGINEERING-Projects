@@ -52,3 +52,15 @@ The dashboard can then be accessed on the browser using this URL - http://localh
 - scikit-learn - v0.22.2.post1
 - Py2neo - v4.3.0
 - imblearn - 0.6.2
+
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/graph-ml-fraud-detection/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Use an approved synthetic graph and validate any visualization data before hosting. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

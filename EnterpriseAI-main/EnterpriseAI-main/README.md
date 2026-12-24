@@ -33,3 +33,14 @@ This project explores the development of AI-powered chatbots to improve customer
 
 This project demonstrates how AI-driven chatbots can revolutionize customer service, offering an efficient and scalable solution for businesses in various industries. The potential for continuous learning and improvement makes it an invaluable tool for future business operations.
 
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/enterpriseai/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Host inference behind a web adapter if the trained artifacts and input contract are available. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

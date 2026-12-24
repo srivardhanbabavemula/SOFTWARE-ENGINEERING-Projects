@@ -91,6 +91,16 @@ Usage:
 7.visit localhost/banking/staff_login.php (staff login)
 
 Note: The customer passwords are hashed and stored in the database. You will not be able to see it.
-The password is 'rash' for almost all the customers,just in case if you want to login with the pre added customer. 
+The password is 'rash' for almost all the customers,just in case if you want to login with the pre added customer.
 
+## Live sample-data demo
 
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/online-banking-system/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Public hosting requires remediation of legacy authentication and data handling. The original banking database should stay isolated. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)

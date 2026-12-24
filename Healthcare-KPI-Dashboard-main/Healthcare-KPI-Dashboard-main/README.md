@@ -61,3 +61,15 @@ Hospitals often lack centralized systems to measure **doctor performance**, **pa
 The Healthcare KPI Dashboard empowered hospital management to optimize doctor allocation and track patient care KPIs. It brought visibility to real-time operational performance and promoted a culture of continuous improvement backed by data.
 
 ---
+
+## Live sample-data demo
+
+[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/healthcare-kpi-dashboard/)
+
+Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
+
+Avoid publishing healthcare records. Use an approved synthetic fixture. See [Running](RUNNING.md) for the scope of the original runtime.
+
+- [Silent subtitled walkthrough](docs/videos/silent-subtitled.mp4)
+- [Narrated live walkthrough](docs/videos/narrated-live.mp4)
+- [Narrated architecture animation](docs/videos/animated-narrated.mp4)
