@@ -97,4 +97,4 @@ stackoverflow    : 1
 
 Uses the existing dashboard editor and metric rendering with sample data. Edits persist in localStorage on the current browser.
 
-[Watch the subtitled walkthrough](docs/videos/live-walkthrough.mp4) · [Architecture](ARCHITECTURE.md) · [Run and deploy](RUNNING.md)
+[Watch the subtitled walkthrough](docs/videos/live-walkthrough.mp4) · [Watch the narrated animation](docs/videos/narrated-animation.mp4) · [Architecture](ARCHITECTURE.md) · [Run and deploy](RUNNING.md)
