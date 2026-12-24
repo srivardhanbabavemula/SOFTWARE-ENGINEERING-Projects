@@ -90,3 +90,11 @@ attendees        : 1,
 articles         : 1,
 stackoverflow    : 1
 ```
+
+## Hosted portfolio demo
+
+[Open the live demo](https://portfolio-startup-metrics-dashboard.vercel.app/)
+
+Uses the existing dashboard editor and metric rendering with sample data. Edits persist in localStorage on the current browser.
+
+[Watch the subtitled walkthrough](docs/videos/live-walkthrough.mp4) · [Architecture](ARCHITECTURE.md) · [Run and deploy](RUNNING.md)
