@@ -64,7 +64,7 @@ The Healthcare KPI Dashboard empowered hospital management to optimize doctor al
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/healthcare-kpi-dashboard/)
+[Healthcare KPI SQL and reporting assets](https://healthcare-kpi-dashboard.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
