@@ -95,7 +95,7 @@ The password is 'rash' for almost all the customers,just in case if you want to 
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/online-banking-system/)
+[PHP and MySQL banking demonstration](https://online-banking-system-neon.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 

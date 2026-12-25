@@ -12,4 +12,4 @@ Review bank_db.sql and the connection configuration. Create an isolated syntheti
 
 Public hosting requires remediation of legacy authentication and data handling. The original banking database should stay isolated.
 
-[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/online-banking-system/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[PHP and MySQL banking demonstration](https://online-banking-system-neon.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
