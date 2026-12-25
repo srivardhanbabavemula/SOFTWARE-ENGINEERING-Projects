@@ -12,4 +12,4 @@ Open Global_Superstore_Dashboard.pbix, review the data source and validate dashb
 
 Use Power BI Service with an authorized workspace or a sanitized browser export.
 
-[Power BI retail sales report](https://power-bi-retail-sales-dashboard.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Power BI Retail Sales Dashboard](https://power-bi-retail-sales-dashboard.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

@@ -3,7 +3,7 @@ Revolutionize your retail strategy with Power BI's Sales Dashboard. This user-fr
 
 ## Live sample-data demo
 
-[Power BI retail sales report](https://power-bi-retail-sales-dashboard.vercel.app/)
+[Power BI Retail Sales Dashboard](https://power-bi-retail-sales-dashboard.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
