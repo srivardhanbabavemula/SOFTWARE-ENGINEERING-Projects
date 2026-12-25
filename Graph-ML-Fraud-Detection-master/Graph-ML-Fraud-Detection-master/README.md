@@ -55,7 +55,7 @@ The dashboard can then be accessed on the browser using this URL - http://localh
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/graph-ml-fraud-detection/)
+[Graph fraud classification experiments and a browser graph view](https://graph-ml-fraud-detection.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
