@@ -12,4 +12,4 @@ Review the connection and deployment settings in the original README before runn
 
 Live deployment needs an authorized Azure subscription and a sample data source.
 
-[Azure warehouse implementation assets](https://modern-data-warehouse-azure.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Modern Data Warehouse Azure](https://modern-data-warehouse-azure.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.

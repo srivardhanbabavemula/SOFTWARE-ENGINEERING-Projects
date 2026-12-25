@@ -190,7 +190,7 @@ MIT License - See LICENSE file for details
 
 ## Live sample-data demo
 
-[Azure warehouse implementation assets](https://modern-data-warehouse-azure.vercel.app/)
+[Modern Data Warehouse Azure](https://modern-data-warehouse-azure.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
