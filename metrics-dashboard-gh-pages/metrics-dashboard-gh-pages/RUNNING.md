@@ -5,4 +5,4 @@
 3. Deploy the contents of the hosted folder as a dedicated Vercel project with the CLI. Run vercel --prod from the hosted directory.
 4. Open the HTTPS production URL and repeat the same check before sharing the link.
 
-[Current production demo](https://portfolio-startup-metrics-dashboard.vercel.app/)
+[Startup Metrics Dashboard](https://startup-metrics-dashboard-beta.vercel.app/)

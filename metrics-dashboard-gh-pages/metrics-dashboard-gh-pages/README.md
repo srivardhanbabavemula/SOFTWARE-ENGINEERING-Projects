@@ -93,7 +93,7 @@ stackoverflow    : 1
 
 ## Hosted portfolio demo
 
-[Open the live demo](https://portfolio-startup-metrics-dashboard.vercel.app/)
+[Startup Metrics Dashboard](https://startup-metrics-dashboard-beta.vercel.app/)
 
 Uses the existing dashboard editor and metric rendering with sample data. Edits persist in localStorage on the current browser.
 
