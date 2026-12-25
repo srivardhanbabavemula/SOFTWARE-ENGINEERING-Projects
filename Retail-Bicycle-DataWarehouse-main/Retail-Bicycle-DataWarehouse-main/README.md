@@ -48,7 +48,7 @@ Abdul Wahab
 
 ## Live sample-data demo
 
-[Open the verified browser demo](https://portfolio-project-sample-demos.vercel.app/retail-bicycle-datawarehouse/)
+[Retail warehouse and Power BI reporting assets](https://retail-bicycle-datawarehouse.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
