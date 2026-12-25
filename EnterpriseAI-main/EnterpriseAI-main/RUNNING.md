@@ -12,4 +12,4 @@ Review the relative paths in train_chatbot.py, train the intent classifier, then
 
 Host inference behind a web adapter if the trained artifacts and input contract are available.
 
-[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/enterpriseai/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Desktop intent chatbot](https://enterpriseai-olive.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
