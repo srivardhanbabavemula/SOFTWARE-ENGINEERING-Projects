@@ -184,7 +184,7 @@ I am an AI Enthusiast and  Data science & ML practitioner
 
 ## Live sample-data demo
 
-[Telecom churn prediction notebook](https://telecom-customer-churn-prediction-drab.vercel.app/)
+[Telecom Customer Churn Prediction](https://telecom-customer-churn-prediction-drab.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
