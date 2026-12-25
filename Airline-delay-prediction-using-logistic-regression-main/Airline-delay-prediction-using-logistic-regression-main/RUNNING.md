@@ -12,4 +12,4 @@ Run the notebook cells in order and inspect the held-out classifier evaluation.
 
 Use generated or duly licensed flight records for a hosted prediction demo.
 
-[Verified browser sample](https://portfolio-project-sample-demos.vercel.app/airline-delay/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
+[Notebook for flight-delay classification](https://airline-delay-prediction-using-logistic-regression.vercel.app/). To run the same demo locally, run `python -m http.server 8000 --directory hosted` from this project folder and open `http://localhost:8000`.
