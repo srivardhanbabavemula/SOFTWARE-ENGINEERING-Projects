@@ -35,7 +35,7 @@ This project demonstrates how AI-driven chatbots can revolutionize customer serv
 
 ## Live sample-data demo
 
-[Desktop intent chatbot](https://enterpriseai-olive.vercel.app/)
+[EnterpriseAI](https://enterpriseai-olive.vercel.app/)
 
 Choose **Sample A** and **Sample B** to run two synthetic fixtures. **View the demo code** shows the exact function that runs on the page.
 
